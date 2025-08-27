@@ -1,0 +1,32 @@
+[
+  {
+    "category": "学习",
+    "sites": [
+      {
+        "name": "菜鸟教程",
+        "url": "https://www.runoob.com",
+        "logo": "/icons/runoob.svg"
+      },
+      {
+        "name": "LeetCode",
+        "url": "https://leetcode.cn",
+        "logo": "/icons/leetcode.svg"
+      }
+    ]
+  },
+  {
+    "category": "工具",
+    "sites": [
+      {
+        "name": "Google 翻译",
+        "url": "https://translate.google.com",
+        "logo": "/icons/googletranslate.svg"
+      },
+      {
+        "name": "TinyPNG",
+        "url": "https://tinypng.com",
+        "logo": "/icons/tinify.svg"
+      }
+    ]
+  }
+]
